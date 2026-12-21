@@ -1,0 +1,11 @@
+# secrets
+.env
+*.key
+# generated data and index (rebuild with data_gen + ingest)
+data/
+# python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

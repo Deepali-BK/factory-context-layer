@@ -1,0 +1,19 @@
+[project]
+name = "factory-context-layer"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "litellm>=1.114.2",
+    "mcp<2",
+    "numpy>=2.5.5",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.21.0",
+    "rank-bm25>=0.2.2",
+    "scikit-learn>=1.10.0",
+    "sentence-transformers>=6.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
